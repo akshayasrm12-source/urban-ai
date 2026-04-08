@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UrbanIQ — Smart City Planning Intelligence</title>
+  <meta name="description" content="AI-powered urban planning intelligence platform that generates optimized, sustainable city development proposals in seconds." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- BACKGROUND GRID -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-orbs" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <div class="nav-brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <path d="M14 2L26 8V20L14 26L2 20V8L14 2Z" stroke="url(#grad1)" stroke-width="1.5" fill="none"/>
+            <path d="M14 8L20 11V17L14 20L8 17V11L14 8Z" fill="url(#grad1)" opacity="0.5"/>
+            <defs>
+              <linearGradient id="grad1" x1="2" y1="2" x2="26" y2="26">
+                <stop offset="0%" stop-color="#7aab8a"/>
+                <stop offset="100%" stop-color="#c9933a"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <span class="brand-name">Urban<span class="brand-accent">IQ</span></span>
+      </div>
+      <div class="nav-links">
+        <a href="#planner" class="nav-link">Planner</a>
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#how-it-works" class="nav-link">How it Works</a>
+      </div>
+      <div class="nav-badge">
+        <span class="badge-dot"></span>
+        AI System v3.0
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home" aria-labelledby="hero-heading">
+    <div class="hero-content">
+      <div class="hero-pill">
+        <svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor"><circle cx="5" cy="5" r="5"/></svg>
+        Powered by Advanced Planning Intelligence
+      </div>
+      <h1 id="hero-heading" class="hero-title">
+        Design the <span class="gradient-text">Future City</span><br>
+        with AI Precision
+      </h1>
+      <p class="hero-subtitle">
+        Input your city's data. Get a complete, actionable urban development proposal — covering zoning, transit, green spaces, sustainability, and more — in seconds.
+      </p>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number">7</span>
+          <span class="stat-label">Planning Domains</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat-item">
+          <span class="stat-number">6</span>
+          <span class="stat-label">Input Parameters</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat-item">
+          <span class="stat-number">100%</span>
+          <span class="stat-label">Actionable Output</span>
+        </div>
+      </div>
+      <a href="#planner" class="hero-cta">
+        Start Planning
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M8 1l7 7-7 7M1 8h14" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+      </a>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="city-viz">
+        <div class="city-grid">
+          <div class="city-block b1"></div>
+          <div class="city-block b2"></div>
+          <div class="city-block b3"></div>
+          <div class="city-block b4"></div>
+          <div class="city-block b5"></div>
+          <div class="city-block b6"></div>
+          <div class="city-block b7"></div>
+          <div class="city-block b8"></div>
+        </div>
+        <div class="city-label">Urban Master Plan</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES SECTION -->
+  <section class="features" id="features" aria-labelledby="features-heading">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 id="features-heading" class="section-title">Comprehensive Planning <span class="gradient-text">Capabilities</span></h2>
+        <p class="section-subtitle">Powered by multi-domain AI reasoning across every critical urban planning dimension.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card" id="feature-land-use">
+          <div class="feature-icon" style="--icon-color: #22d3ee;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="9" height="13"/><rect x="13" y="2" width="9" height="18"/><path d="M2 3h6M17 2v3"/></svg>
+          </div>
+          <h3 class="feature-title">Land Use Planning</h3>
+          <p class="feature-desc">Zoning optimization for residential, commercial, and industrial areas with density modeling and mixed-use corridors.</p>
+        </div>
+        <div class="feature-card" id="feature-transport">
+          <div class="feature-icon" style="--icon-color: #818cf8;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 12h18M12 3v18M5 5l14 14M19 5L5 19"/></svg>
+          </div>
+          <h3 class="feature-title">Traffic & Transit</h3>
+          <p class="feature-desc">BRT networks, congestion pricing zones, micro-mobility infrastructure, and smart signal optimization.</p>
+        </div>
+        <div class="feature-card" id="feature-green">
+          <div class="feature-icon" style="--icon-color: #4ade80;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22V12M12 12C12 7 7 4 3 6c0 5 4 8 9 8M12 12c0-5 5-8 9-6-1 5-5 8-9 8"/></svg>
+          </div>
+          <h3 class="feature-title">Green Spaces</h3>
+          <p class="feature-desc">Urban forest planning, pocket parks, greenway networks, and canopy cover targets to combat heat island effects.</p>
+        </div>
+        <div class="feature-card" id="feature-water">
+          <div class="feature-icon" style="--icon-color: #38bdf8;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C9 8 5 10 5 15a7 7 0 0014 0c0-5-4-7-7-13z"/></svg>
+          </div>
+          <h3 class="feature-title">Water Management</h3>
+          <p class="feature-desc">Stormwater bioswale retrofits, greywater recycling mandates, and aquifer recharge zone protection strategies.</p>
+        </div>
+        <div class="feature-card" id="feature-energy">
+          <div class="feature-icon" style="--icon-color: #fb923c;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2L4.5 13.5H11L10 22l9-12H13L13 2z"/></svg>
+          </div>
+          <h3 class="feature-title">Renewable Energy</h3>
+          <p class="feature-desc">Solar rooftop mandates, smart-grid modernization, and clean energy transition roadmaps with phased incentive structures.</p>
+        </div>
+        <div class="feature-card" id="feature-waste">
+          <div class="feature-icon" style="--icon-color: #f472b6;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/><path d="M10 11v6M14 11v6"/></svg>
+          </div>
+          <h3 class="feature-title">Waste Systems</h3>
+          <p class="feature-desc">Pneumatic waste collection corridors, circular economy integration, and composting program logistics for urban districts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works" id="how-it-works" aria-labelledby="hiw-heading">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 id="hiw-heading" class="section-title">How <span class="gradient-text">It Works</span></h2>
+        <p class="section-subtitle">From raw data to actionable city blueprint in three steps.</p>
+      </div>
+      <div class="steps-container">
+        <div class="step" id="step-1">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h3 class="step-title">Input City Data</h3>
+            <p class="step-desc">Provide location, population figures, environmental metrics, existing infrastructure details, and sustainability targets.</p>
+          </div>
+        </div>
+        <div class="step-connector" aria-hidden="true"></div>
+        <div class="step" id="step-2">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <h3 class="step-title">AI Analysis</h3>
+            <p class="step-desc">The system identifies key issues, infrastructure gaps, environmental constraints, and growth bottlenecks through multi-domain reasoning.</p>
+          </div>
+        </div>
+        <div class="step-connector" aria-hidden="true"></div>
+        <div class="step" id="step-3">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h3 class="step-title">Get Your Blueprint</h3>
+            <p class="step-desc">Receive a structured, phased urban development proposal with impact analysis, implementation roadmap, and projected benefits.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN PLANNER SECTION -->
+  <section class="planner-section" id="planner" aria-labelledby="planner-heading">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 id="planner-heading" class="section-title">Urban Planning <span class="gradient-text">Generator</span></h2>
+        <p class="section-subtitle">Fill in your city's details below. Our AI will generate a complete, actionable development proposal.</p>
+      </div>
+
+      <div class="planner-layout">
+        <!-- INPUT FORM -->
+        <div class="input-panel" role="form" aria-label="Urban planning input form">
+          <form id="plannerForm" novalidate>
+
+            <!-- LOCATION -->
+            <div class="form-section" id="section-location">
+              <div class="form-section-header">
+                <div class="form-section-icon" style="background: linear-gradient(135deg, #22d3ee22, #22d3ee44);">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#22d3ee" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <h3 class="form-section-title">Location</h3>
+              </div>
+              <div class="form-grid form-grid-3">
+                <div class="form-group">
+                  <label for="city" class="form-label">City <span class="required">*</span></label>
+                  <input type="text" id="city" name="city" class="form-input" placeholder="e.g. Bangalore" required />
+                </div>
+                <div class="form-group">
+                  <label for="state" class="form-label">State / Province</label>
+                  <input type="text" id="state" name="state" class="form-input" placeholder="e.g. Karnataka" />
+                </div>
+                <div class="form-group">
+                  <label for="country" class="form-label">Country <span class="required">*</span></label>
+                  <input type="text" id="country" name="country" class="form-input" placeholder="e.g. India" required />
+                </div>
+              </div>
+            </div>
+
+            <!-- POPULATION -->
+            <div class="form-section" id="section-population">
+              <div class="form-section-header">
+                <div class="form-section-icon" style="background: linear-gradient(135deg, #818cf822, #818cf844);">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#818cf8" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+                </div>
+                <h3 class="form-section-title">Population & Demographics</h3>
+              </div>
+              <div class="form-grid form-grid-2">
+                <div class="form-group">
+                  <label for="population" class="form-label">Total Population <span class="required">*</span></label>
+                  <input type="number" id="population" name="population" class="form-input" placeholder="e.g. 1200000" min="1000" required />
+                </div>
+                <div class="form-group">
+                  <label for="growthRate" class="form-label">Annual Growth Rate (%)</label>
+                  <input type="number" id="growthRate" name="growthRate" class="form-input" placeholder="e.g. 3.5" step="0.1" min="0" max="20" />
+                </div>
+                <div class="form-group">
+                  <label for="medianAge" class="form-label">Median Age (years)</label>
+                  <input type="number" id="medianAge" name="medianAge" class="form-input" placeholder="e.g. 32" min="10" max="80" />
+                </div>
+                <div class="form-group">
+                  <label for="density" class="form-label">Population Density (per km²)</label>
+                  <input type="number" id="density" name="density" class="form-input" placeholder="e.g. 4500" min="10" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="incomeLevel" class="form-label">Income Distribution</label>
+                <select id="incomeLevel" name="incomeLevel" class="form-select">
+                  <option value="">Select income profile</option>
+                  <option value="high-inequality">High Inequality (Large gap)</option>
+                  <option value="moderate">Moderate (Mixed income)</option>
+                  <option value="emerging">Emerging Middle Class</option>
+                  <option value="affluent">Predominantly Affluent</option>
+                  <option value="low-income">Predominantly Low Income</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- ENVIRONMENT -->
+            <div class="form-section" id="section-environment">
+              <div class="form-section-header">
+                <div class="form-section-icon" style="background: linear-gradient(135deg, #4ade8022, #4ade8044);">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4ade80" stroke-width="2"><path d="M12 22V12M12 12C12 7 7 4 3 6c0 5 4 8 9 8M12 12c0-5 5-8 9-6-1 5-5 8-9 8"/></svg>
+                </div>
+                <h3 class="form-section-title">Environmental Data</h3>
+              </div>
+              <div class="form-grid form-grid-2">
+                <div class="form-group">
+                  <label for="aqi" class="form-label">Air Quality Index (AQI)</label>
+                  <input type="number" id="aqi" name="aqi" class="form-input" placeholder="e.g. 85 (0=Best, 500=Worst)" min="0" max="500" />
+                  <span class="form-hint">0=Excellent, &lt;50=Good, 51–100=Moderate, 101–200=Unhealthy</span>
+                </div>
+                <div class="form-group">
+                  <label for="waterAvailability" class="form-label">Water Availability</label>
+                  <select id="waterAvailability" name="waterAvailability" class="form-select">
+                    <option value="">Select water status</option>
+                    <option value="abundant">Abundant (High rainfall, rivers nearby)</option>
+                    <option value="moderate">Moderate (Seasonal variability)</option>
+                    <option value="scarce">Scarce (Drought-prone, depleting aquifers)</option>
+                    <option value="critical">Critical (Water rationing active)</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="greenCover" class="form-label">Current Green Cover (%)</label>
+                  <input type="number" id="greenCover" name="greenCover" class="form-input" placeholder="e.g. 12" min="0" max="100" />
+                </div>
+                <div class="form-group">
+                  <label for="climateZone" class="form-label">Climate Zone</label>
+                  <select id="climateZone" name="climateZone" class="form-select">
+                    <option value="">Select climate zone</option>
+                    <option value="tropical">Tropical (Hot & Humid)</option>
+                    <option value="arid">Arid / Semi-Arid (Hot & Dry)</option>
+                    <option value="temperate">Temperate (Mild)</option>
+                    <option value="continental">Continental (Cold winters)</option>
+                    <option value="coastal">Coastal (Marine influence)</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- INFRASTRUCTURE -->
+            <div class="form-section" id="section-infrastructure">
+              <div class="form-section-header">
+                <div class="form-section-icon" style="background: linear-gradient(135deg, #fb923c22, #fb923c44);">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fb923c" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                </div>
+                <h3 class="form-section-title">Existing Infrastructure</h3>
+              </div>
+              <div class="form-group">
+                <label for="roadCondition" class="form-label">Road Network Condition</label>
+                <select id="roadCondition" name="roadCondition" class="form-select">
+                  <option value="">Select road condition</option>
+                  <option value="excellent">Excellent (Well-maintained, low congestion)</option>
+                  <option value="good">Good (Minor bottlenecks, aging sections)</option>
+                  <option value="poor">Poor (Significant congestion, frequent potholes)</option>
+                  <option value="critical">Critical (Inadequate for current population)</option>
+                </select>
+              </div>
+              <div class="form-grid form-grid-2">
+                <div class="form-group">
+                  <label for="publicTransit" class="form-label">Public Transit Type</label>
+                  <select id="publicTransit" name="publicTransit" class="form-select">
+                    <option value="">Select transit level</option>
+                    <option value="none">None / Very Limited (Bus only)</option>
+                    <option value="basic">Basic (Bus + some rail)</option>
+                    <option value="moderate">Moderate (Metro / BRT exists)</option>
+                    <option value="advanced">Advanced (Integrated multi-modal)</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="housingStock" class="form-label">Housing Stock Status</label>
+                  <select id="housingStock" name="housingStock" class="form-select">
+                    <option value="">Select housing status</option>
+                    <option value="deficit">Deficit (Significant shortage)</option>
+                    <option value="adequate">Adequate (Meets current demand)</option>
+                    <option value="surplus">Surplus (Vacancy issues)</option>
+                    <option value="informal">Primarily Informal Settlements</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="utilities" class="form-label">Utility Coverage (%)</label>
+                <input type="number" id="utilities" name="utilities" class="form-input" placeholder="e.g. 72 (electricity / sewage / water coverage)" min="0" max="100" />
+                <span class="form-hint">Estimate % of population with reliable access to all basic utilities.</span>
+              </div>
+            </div>
+
+            <!-- SUSTAINABILITY GOALS -->
+            <div class="form-section" id="section-sustainability">
+              <div class="form-section-header">
+                <div class="form-section-icon" style="background: linear-gradient(135deg, #f472b622, #f472b644);">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f472b6" stroke-width="2"><path d="M13 2L4.5 13.5H11L10 22l9-12H13L13 2z"/></svg>
+                </div>
+                <h3 class="form-section-title">Sustainability Goals</h3>
+              </div>
+              <div class="form-grid form-grid-2">
+                <div class="form-group">
+                  <label for="carbonTarget" class="form-label">Carbon Reduction Target (%)</label>
+                  <input type="number" id="carbonTarget" name="carbonTarget" class="form-input" placeholder="e.g. 40" min="0" max="100" />
+                  <span class="form-hint">Target % reduction from current baseline by 2035.</span>
+                </div>
+                <div class="form-group">
+                  <label for="renewableTarget" class="form-label">Renewable Energy Target (%)</label>
+                  <input type="number" id="renewableTarget" name="renewableTarget" class="form-input" placeholder="e.g. 60" min="0" max="100" />
+                  <span class="form-hint">% of city energy from renewables by target year.</span>
+                </div>
+                <div class="form-group">
+                  <label for="greenSpaceTarget" class="form-label">Green Space Target (%)</label>
+                  <input type="number" id="greenSpaceTarget" name="greenSpaceTarget" class="form-input" placeholder="e.g. 25" min="0" max="100" />
+                  <span class="form-hint">Target % of city area as green/open space.</span>
+                </div>
+                <div class="form-group">
+                  <label for="timelineYears" class="form-label">Planning Horizon (Years)</label>
+                  <select id="timelineYears" name="timelineYears" class="form-select">
+                    <option value="">Select timeline</option>
+                    <option value="5">5 Years (Near-term)</option>
+                    <option value="10" selected>10 Years (Medium-term)</option>
+                    <option value="20">20 Years (Long-term)</option>
+                    <option value="30">30 Years (Vision plan)</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="priorities" class="form-label">Priority Areas (select all that apply)</label>
+                <div class="checkbox-group" id="priorities">
+                  <label class="checkbox-option" for="prio-transit">
+                    <input type="checkbox" id="prio-transit" name="priorities" value="transit" />
+                    <span class="checkbox-custom"></span>
+                    <span>Public Transit</span>
+                  </label>
+                  <label class="checkbox-option" for="prio-housing">
+                    <input type="checkbox" id="prio-housing" name="priorities" value="housing" />
+                    <span class="checkbox-custom"></span>
+                    <span>Affordable Housing</span>
+                  </label>
+                  <label class="checkbox-option" for="prio-climate">
+                    <input type="checkbox" id="prio-climate" name="priorities" value="climate" />
+                    <span class="checkbox-custom"></span>
+                    <span>Climate Resilience</span>
+                  </label>
+                  <label class="checkbox-option" for="prio-economy">
+                    <input type="checkbox" id="prio-economy" name="priorities" value="economy" />
+                    <span class="checkbox-custom"></span>
+                    <span>Economic Growth</span>
+                  </label>
+                  <label class="checkbox-option" for="prio-health">
+                    <input type="checkbox" id="prio-health" name="priorities" value="health" />
+                    <span class="checkbox-custom"></span>
+                    <span>Public Health</span>
+                  </label>
+                  <label class="checkbox-option" for="prio-digital">
+                    <input type="checkbox" id="prio-digital" name="priorities" value="digital" />
+                    <span class="checkbox-custom"></span>
+                    <span>Digital Infrastructure</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" id="loadSampleBtn" class="btn-secondary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v8a2 2 0 002 2h12a2 2 0 002-2v-8M16 6l-4-4-4 4M12 2v13"/></svg>
+                Load Sample Data
+              </button>
+              <button type="submit" id="generateBtn" class="btn-primary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L4.5 13.5H11L10 22l9-12H13L13 2z"/></svg>
+                Generate Urban Plan
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- OUTPUT PANEL -->
+        <div class="output-panel" id="outputPanel" aria-live="polite" aria-label="Planning output results">
+          <!-- EMPTY STATE -->
+          <div class="empty-state" id="emptyState">
+            <div class="empty-icon" aria-hidden="true">
+              <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                <path d="M32 4L60 18V46L32 60L4 46V18L32 4Z" stroke="url(#eg1)" stroke-width="2" fill="none"/>
+                <path d="M32 14L48 22V38L32 46L16 38V22L32 14Z" fill="url(#eg1)" opacity="0.15"/>
+                <path d="M32 24L40 28V36L32 40L24 36V28L32 24Z" fill="url(#eg1)" opacity="0.4"/>
+                <defs>
+                  <linearGradient id="eg1" x1="4" y1="4" x2="60" y2="60">
+                    <stop offset="0%" stop-color="#22d3ee"/>
+                    <stop offset="100%" stop-color="#818cf8"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <h3 class="empty-title">Your Urban Blueprint Awaits</h3>
+            <p class="empty-desc">Fill in your city's information in the form and click <strong>Generate Urban Plan</strong> to get a complete, AI-powered development proposal.</p>
+            <div class="empty-tags">
+              <span class="tag">Land Use</span>
+              <span class="tag">Transportation</span>
+              <span class="tag">Green Spaces</span>
+              <span class="tag">Sustainability</span>
+              <span class="tag">Impact Analysis</span>
+            </div>
+          </div>
+
+          <!-- LOADING STATE -->
+          <div class="loading-state" id="loadingState" style="display:none;" aria-label="Generating urban plan">
+            <div class="loading-animation">
+              <div class="loader-ring"></div>
+              <div class="loader-ring loader-ring-2"></div>
+              <div class="loader-ring loader-ring-3"></div>
+            </div>
+            <h3 class="loading-title">Generating Urban Blueprint...</h3>
+            <div class="loading-steps" id="loadingSteps">
+              <div class="loading-step active" id="ls-1">
+                <span class="ls-dot"></span> Analyzing demographic data
+              </div>
+              <div class="loading-step" id="ls-2">
+                <span class="ls-dot"></span> Evaluating environmental constraints
+              </div>
+              <div class="loading-step" id="ls-3">
+                <span class="ls-dot"></span> Identifying infrastructure gaps
+              </div>
+              <div class="loading-step" id="ls-4">
+                <span class="ls-dot"></span> Generating planning proposals
+              </div>
+              <div class="loading-step" id="ls-5">
+                <span class="ls-dot"></span> Calculating impact analysis
+              </div>
+            </div>
+          </div>
+
+          <!-- RESULTS STATE -->
+          <div class="results-container" id="resultsContainer" style="display:none;" role="main" aria-label="Urban planning proposal">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <span class="brand-name">Urban<span class="brand-accent">IQ</span></span>
+        <p>AI-powered smart city planning for a sustainable future.</p>
+      </div>
+      <div class="footer-note">
+        <p>Proposals are AI-generated based on provided data. Always validate with certified urban planners before implementation.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
